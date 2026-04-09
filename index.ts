@@ -585,5 +585,4 @@ client.on(Events.InteractionCreate, async (interaction: Interaction) => {
 process.on("unhandledRejection", (error) => {
   console.error("Unhandled rejection (non-fatal):", error);
 });
-
-client.login(DISCORD_TOKEN);
+client.login(process.env.DISCORD_TOKEN);
